@@ -6,18 +6,9 @@ Built for the Adaptive Intelligence Challenge using Adaption (Adaptive Data, Aut
 
 ## Results (60 held-out cases, `eval.csv`, scored with `score.py`)
 
-| Field | Base model | Adapted model |
-|---|---|---|
-| Method | TBD | TBD |
-| Decision | TBD | TBD |
-| Binding constraint | TBD | TBD |
-| FOIR | TBD | TBD |
-| LTV | TBD | TBD |
-| Appraised income (within 2%) | TBD | TBD |
-| Eligible loan (within 2%) | TBD | TBD |
-| All fields correct | TBD | TBD |
+Evaluation set: 60 held-out cases (`eval.csv`), scored per field with `score.py`. Results: TBD.
 
-Base model: Qwen/Qwen3.5-2B. Training: LoRA (r=32, alpha=64), 3 epochs, learning rate 5e-5, run with Adaption AutoScientist (Tiny) on 500 rulebook rows plus 500 general-purpose rows added by Adaption for diversity. Training recipe: chosen by AutoScientist (TBD).
+Base model: Qwen/Qwen3.5-2B. Training: LoRA (r=32, alpha=64), 3 epochs, learning rate 5e-5, run with Adaption AutoScientist (Tiny) on 500 rulebook rows plus 500 general-purpose rows added by Adaption for diversity.
 
 ## How Adaption was used
 
