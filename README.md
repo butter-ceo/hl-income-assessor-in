@@ -17,7 +17,7 @@ Built for the Adaptive Intelligence Challenge using Adaption (Adaptive Data, Aut
 | Eligible loan (within 2%) | TBD | TBD |
 | All fields correct | TBD | TBD |
 
-Base model: TBD. Training recipe: chosen by AutoScientist (TBD).
+Base model: Qwen/Qwen3.5-2B. Training: LoRA (r=32, alpha=64), 3 epochs, learning rate 5e-5, run with Adaption AutoScientist (Tiny) on 500 rulebook rows plus 500 general-purpose rows added by Adaption for diversity. Training recipe: chosen by AutoScientist (TBD).
 
 ## Open Rulebook v1
 
@@ -42,6 +42,8 @@ An illustrative, generic policy written for this project. It is not any lender's
 
 - `train.csv`: 500 synthetic cases. `eval.csv`: 60 held-out cases with no overlap.
 - Every borrower is invented by `generate.py` (fixed seeds). No customer or lender data.
+
+- The data was profiled and adapted in Adaptive Data with a Blueprint. Training used the original completions, because the enhanced completions changed some figures and this task needs exact arithmetic.
 
 ## Reproduce
 
