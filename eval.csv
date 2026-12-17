@@ -1,0 +1,1014 @@
+id,prompt,response
+0,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 37
+ITR: 2 years filed. PAT previous year Rs 15,70,000, latest year Rs 11,50,000. Depreciation previous year Rs 50,000, latest year Rs 1,60,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,70,00,000
+Loan requested: Rs 1,59,00,000 for 20 years at 9.0% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 16,20,000 to Rs 13,10,000, so only the latest year is used: Rs 13,10,000 a year = Rs 1,09,166 a month.
+Appraised monthly income: Rs 1,09,100
+FOIR: 60%
+EMI capacity: Rs 65,460 - existing EMIs Rs 0 = Rs 65,460
+Tenure: 20 years
+Income-based eligibility: Rs 72,70,000
+LTV cap: 75% = Rs 2,02,50,000
+Eligible loan: Rs 72,70,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+1,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 38
+ITR: 2 years filed. PAT previous year Rs 12,10,000, latest year Rs 17,50,000. Depreciation previous year Rs 2,10,000, latest year Rs 50,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,26,00,000
+Loan requested: Rs 1,17,00,000 for 10 years at 10.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 14,20,000 then Rs 18,00,000, not falling, so the average is used: Rs 16,10,000 a year = Rs 1,34,166 a month.
+Appraised monthly income: Rs 1,34,100
+FOIR: 60%
+EMI capacity: Rs 80,460 - existing EMIs Rs 0 = Rs 80,460
+Tenure: 10 years
+Income-based eligibility: Rs 59,60,000
+LTV cap: 75% = Rs 1,69,50,000
+Eligible loan: Rs 59,60,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+2,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 48
+ITR: 2 years filed. PAT previous year Rs 29,50,000, latest year Rs 44,20,000. Depreciation previous year Rs 3,80,000, latest year Rs 2,90,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 25,000 per month
+Property value: Rs 2,46,00,000
+Loan requested: Rs 1,88,00,000 for 30 years at 8.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 33,30,000 then Rs 47,10,000, not falling, so the average is used: Rs 40,20,000 a year = Rs 3,35,000 a month.
+Appraised monthly income: Rs 3,35,000
+FOIR: 60%
+EMI capacity: Rs 2,01,000 - existing EMIs Rs 25,000 = Rs 1,76,000
+Tenure: 22 years (limited by age 70)
+Income-based eligibility: Rs 2,05,90,000
+LTV cap: 75% = Rs 1,84,50,000
+Eligible loan: Rs 1,84,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+3,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 27
+ITR: 2 years filed. PAT previous year Rs 27,20,000, latest year Rs 34,90,000. Depreciation previous year Rs 2,60,000, latest year Rs 50,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 53,000 per month
+Property value: Rs 1,88,00,000
+Loan requested: Rs 1,05,00,000 for 15 years at 9.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 29,80,000 then Rs 35,40,000, not falling, so the average is used: Rs 32,60,000 a year = Rs 2,71,666 a month.
+Appraised monthly income: Rs 2,71,600
+FOIR: 60%
+EMI capacity: Rs 1,62,960 - existing EMIs Rs 53,000 = Rs 1,09,960
+Tenure: 15 years
+Income-based eligibility: Rs 1,03,70,000
+LTV cap: 75% = Rs 1,41,00,000
+Eligible loan: Rs 1,03,70,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+4,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 28
+ITR: 2 years filed. PAT previous year Rs 16,10,000, latest year Rs 18,40,000. Depreciation previous year Rs 4,80,000, latest year Rs 80,000
+GST turnover (last 12 months): Rs 3,85,00,000
+Rental income: none
+Existing EMIs: Rs 24,000 per month
+Property value: Rs 2,29,00,000
+Loan requested: Rs 1,27,00,000 for 15 years at 8.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 20,90,000 to Rs 19,20,000, so only the latest year is used: Rs 19,20,000 a year = Rs 1,60,000 a month.
+Appraised monthly income: Rs 1,60,000
+FOIR: 60%
+EMI capacity: Rs 96,000 - existing EMIs Rs 24,000 = Rs 72,000
+Tenure: 15 years
+Income-based eligibility: Rs 73,10,000
+LTV cap: 75% = Rs 1,71,75,000
+Eligible loan: Rs 73,10,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+5,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, chartered accountant, age 36
+ITR: 1 year(s) filed
+Gross professional receipts (latest year): Rs 65,00,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,51,00,000
+Loan requested: Rs 83,00,000 for 15 years at 9.5% p.a.","Method: GROSS_RECEIPTS
+Working: professional with ITR filed, so 50% of gross receipts Rs 65,00,000 = Rs 32,50,000 a year = Rs 2,70,833 a month.
+Appraised monthly income: Rs 2,70,800
+FOIR: 60%
+EMI capacity: Rs 1,62,480 - existing EMIs Rs 0 = Rs 1,62,480
+Tenure: 15 years
+Income-based eligibility: Rs 1,55,50,000
+LTV cap: 75% = Rs 1,13,25,000
+Eligible loan: Rs 83,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+6,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 57
+ITR: 2 years filed. PAT previous year Rs 5,40,000, latest year Rs 5,00,000. Depreciation previous year Rs 2,40,000, latest year Rs 2,50,000
+GST turnover (last 12 months): Rs 4,45,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 67,00,000
+Loan requested: Rs 38,00,000 for 20 years at 8.25% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 7,80,000 to Rs 7,50,000, so only the latest year is used: Rs 7,50,000 a year = Rs 62,500 a month.
+Appraised monthly income: Rs 62,500
+FOIR: 55%
+EMI capacity: Rs 34,375 - existing EMIs Rs 0 = Rs 34,375
+Tenure: 13 years (limited by age 70)
+Income-based eligibility: Rs 32,80,000
+LTV cap: 80% = Rs 53,60,000
+Eligible loan: Rs 32,80,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+7,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 50
+ITR: 2 years filed. PAT previous year Rs 36,50,000, latest year Rs 30,10,000. Depreciation previous year Rs 4,60,000, latest year Rs 1,90,000
+GST turnover (last 12 months): Rs 3,82,00,000
+Rental income: none
+Existing EMIs: Rs 36,000 per month
+Property value: Rs 2,16,00,000
+Loan requested: Rs 1,36,00,000 for 25 years at 8.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 41,10,000 to Rs 32,00,000, so only the latest year is used: Rs 32,00,000 a year = Rs 2,66,666 a month.
+Appraised monthly income: Rs 2,66,600
+FOIR: 60%
+EMI capacity: Rs 1,59,960 - existing EMIs Rs 36,000 = Rs 1,23,960
+Tenure: 20 years (limited by age 70)
+Income-based eligibility: Rs 1,42,80,000
+LTV cap: 75% = Rs 1,62,00,000
+Eligible loan: Rs 1,36,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+8,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 41
+ITR: 2 years filed. PAT previous year Rs 38,00,000, latest year Rs 56,00,000. Depreciation previous year Rs 5,00,000, latest year Rs 3,00,000
+GST turnover (last 12 months): Rs 4,88,00,000
+Rental income: Rs 26,000 per month, documented
+Existing EMIs: Rs 25,000 per month
+Property value: Rs 1,64,00,000
+Loan requested: Rs 1,09,00,000 for 15 years at 10.0% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 43,00,000 then Rs 59,00,000, not falling, so the average is used: Rs 51,00,000 a year = Rs 4,25,000 a month. Add 70% of documented rent Rs 26,000 = Rs 18,200.
+Appraised monthly income: Rs 4,43,200
+FOIR: 60%
+EMI capacity: Rs 2,65,920 - existing EMIs Rs 25,000 = Rs 2,40,920
+Tenure: 15 years
+Income-based eligibility: Rs 2,24,10,000
+LTV cap: 75% = Rs 1,23,00,000
+Eligible loan: Rs 1,09,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+9,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, chartered accountant, age 37
+ITR: 0 year(s) filed
+Gross professional receipts (latest year): Rs 1,02,50,000
+GST turnover (last 12 months): Rs 4,65,00,000
+Rental income: Rs 50,000 per month, documented
+Existing EMIs: Rs 38,000 per month
+Property value: Rs 2,33,00,000
+Loan requested: Rs 1,94,00,000 for 25 years at 9.0% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 15% margin on turnover Rs 4,65,00,000 = Rs 69,75,000 a year = Rs 5,81,250 a month. Add 70% of documented rent Rs 50,000 = Rs 35,000.
+Appraised monthly income: Rs 6,16,200
+FOIR: 60%
+EMI capacity: Rs 3,69,720 - existing EMIs Rs 38,000 = Rs 3,31,720
+Tenure: 25 years
+Income-based eligibility: Rs 3,95,20,000
+LTV cap: 75% = Rs 1,74,75,000
+Eligible loan: Rs 1,74,70,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+10,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 47
+ITR: 2 years filed. PAT previous year Rs 8,70,000, latest year Rs 9,50,000. Depreciation previous year Rs 1,20,000, latest year Rs 0
+GST turnover (last 12 months): Rs 3,74,00,000
+Rental income: none
+Existing EMIs: Rs 61,000 per month
+Property value: Rs 1,25,00,000
+Loan requested: Rs 77,00,000 for 25 years at 9.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 9,90,000 to Rs 9,50,000, so only the latest year is used: Rs 9,50,000 a year = Rs 79,166 a month.
+Appraised monthly income: Rs 79,100
+FOIR: 55%
+EMI capacity: Rs 43,505 - existing EMIs Rs 61,000 = -Rs 17,495
+Decision: NOT_ELIGIBLE
+Reason: existing EMIs use up the full FOIR limit."
+11,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 43
+ITR: 1 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 49,00,000
+Loan requested: Rs 33,00,000 for 30 years at 9.5% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+12,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 62
+ITR: 2 years filed. PAT previous year Rs 8,10,000, latest year Rs 12,80,000. Depreciation previous year Rs 5,00,000, latest year Rs 2,50,000
+GST turnover (last 12 months): Rs 1,18,00,000
+Rental income: Rs 29,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,48,00,000
+Loan requested: Rs 2,20,00,000 for 25 years at 9.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 13,10,000 then Rs 15,30,000, not falling, so the average is used: Rs 14,20,000 a year = Rs 1,18,333 a month. Add 70% of documented rent Rs 29,000 = Rs 20,300.
+Appraised monthly income: Rs 1,38,600
+FOIR: 60%
+EMI capacity: Rs 83,160 - existing EMIs Rs 0 = Rs 83,160
+Tenure: 8 years (limited by age 70)
+Income-based eligibility: Rs 55,20,000
+LTV cap: 75% = Rs 1,86,00,000
+Eligible loan: Rs 55,20,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+13,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 36
+ITR: 2 years filed. PAT previous year Rs 17,00,000, latest year Rs 18,00,000. Depreciation previous year Rs 4,40,000, latest year Rs 2,40,000
+GST turnover (last 12 months): Rs 4,97,00,000
+Rental income: none
+Existing EMIs: Rs 65,000 per month
+Property value: Rs 1,06,00,000
+Loan requested: Rs 99,00,000 for 15 years at 10.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 21,40,000 to Rs 20,40,000, so only the latest year is used: Rs 20,40,000 a year = Rs 1,70,000 a month.
+Appraised monthly income: Rs 1,70,000
+FOIR: 60%
+EMI capacity: Rs 1,02,000 - existing EMIs Rs 65,000 = Rs 37,000
+Tenure: 15 years
+Income-based eligibility: Rs 33,40,000
+LTV cap: 75% = Rs 79,50,000
+Eligible loan: Rs 33,40,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+14,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 58
+ITR: 2 years filed. PAT previous year Rs 28,20,000, latest year Rs 18,90,000. Depreciation previous year Rs 4,10,000, latest year Rs 4,60,000
+GST turnover (last 12 months): Rs 3,78,00,000
+Rental income: none
+Existing EMIs: Rs 57,000 per month
+Property value: Rs 1,53,00,000
+Loan requested: Rs 87,00,000 for 25 years at 8.25% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 32,30,000 to Rs 23,50,000, so only the latest year is used: Rs 23,50,000 a year = Rs 1,95,833 a month.
+Appraised monthly income: Rs 1,95,800
+FOIR: 60%
+EMI capacity: Rs 1,17,480 - existing EMIs Rs 57,000 = Rs 60,480
+Tenure: 12 years (limited by age 70)
+Income-based eligibility: Rs 55,10,000
+LTV cap: 75% = Rs 1,14,75,000
+Eligible loan: Rs 55,10,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+15,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 46
+Net monthly salary: Rs 2,91,000. Average monthly variable pay: Rs 19,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,33,00,000
+Loan requested: Rs 1,40,00,000 for 10 years at 9.0% p.a.","Method: SALARIED
+Working: net salary Rs 2,91,000 + 50% of variable pay Rs 19,000 = Rs 3,00,500 a month.
+Appraised monthly income: Rs 3,00,500
+FOIR: 60%
+EMI capacity: Rs 1,80,300 - existing EMIs Rs 0 = Rs 1,80,300
+Tenure: 10 years
+Income-based eligibility: Rs 1,42,30,000
+LTV cap: 75% = Rs 1,74,75,000
+Eligible loan: Rs 1,40,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+16,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 42
+ITR: 1 year(s) filed
+GST turnover (last 12 months): Rs 5,00,00,000
+Rental income: Rs 43,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,93,00,000
+Loan requested: Rs 1,57,00,000 for 15 years at 8.5% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 10% margin on turnover Rs 5,00,00,000 = Rs 50,00,000 a year = Rs 4,16,666 a month. Add 70% of documented rent Rs 43,000 = Rs 30,100.
+Appraised monthly income: Rs 4,46,700
+FOIR: 60%
+EMI capacity: Rs 2,68,020 - existing EMIs Rs 0 = Rs 2,68,020
+Tenure: 15 years
+Income-based eligibility: Rs 2,72,10,000
+LTV cap: 75% = Rs 2,19,75,000
+Eligible loan: Rs 1,57,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+17,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 34
+ITR: 2 years filed. PAT previous year Rs 29,20,000, latest year Rs 36,40,000. Depreciation previous year Rs 1,00,000, latest year Rs 2,20,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 25,000 per month
+Property value: Rs 1,94,00,000
+Loan requested: Rs 1,64,00,000 for 25 years at 9.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 30,20,000 then Rs 38,60,000, not falling, so the average is used: Rs 34,40,000 a year = Rs 2,86,666 a month.
+Appraised monthly income: Rs 2,86,600
+FOIR: 60%
+EMI capacity: Rs 1,71,960 - existing EMIs Rs 25,000 = Rs 1,46,960
+Tenure: 25 years
+Income-based eligibility: Rs 1,68,20,000
+LTV cap: 75% = Rs 1,45,50,000
+Eligible loan: Rs 1,45,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+18,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 36
+Net monthly salary: Rs 86,000. Average monthly variable pay: Rs 0
+Rental income: none
+Existing EMIs: Rs 34,000 per month
+Property value: Rs 2,12,00,000
+Loan requested: Rs 1,93,00,000 for 15 years at 8.5% p.a.","Method: SALARIED
+Working: net salary Rs 86,000 + 50% of variable pay Rs 0 = Rs 86,000 a month.
+Appraised monthly income: Rs 86,000
+FOIR: 55%
+EMI capacity: Rs 47,300 - existing EMIs Rs 34,000 = Rs 13,300
+Tenure: 15 years
+Income-based eligibility: Rs 13,50,000
+LTV cap: 75% = Rs 1,59,00,000
+Eligible loan: Rs 13,50,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+19,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 30
+ITR: 0 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 43,00,000
+Loan requested: Rs 32,00,000 for 20 years at 8.25% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+20,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 33
+ITR: 0 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: Rs 15,000 per month, documented
+Existing EMIs: Rs 10,000 per month
+Property value: Rs 2,01,00,000
+Loan requested: Rs 1,15,00,000 for 20 years at 9.5% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+21,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 27
+ITR: 0 year(s) filed
+GST turnover (last 12 months): Rs 3,10,00,000
+Rental income: Rs 51,000 per month, documented
+Existing EMIs: Rs 41,000 per month
+Property value: Rs 2,24,00,000
+Loan requested: Rs 1,54,00,000 for 15 years at 9.0% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 10% margin on turnover Rs 3,10,00,000 = Rs 31,00,000 a year = Rs 2,58,333 a month. Add 70% of documented rent Rs 51,000 = Rs 35,700.
+Appraised monthly income: Rs 2,94,000
+FOIR: 60%
+EMI capacity: Rs 1,76,400 - existing EMIs Rs 41,000 = Rs 1,35,400
+Tenure: 15 years
+Income-based eligibility: Rs 1,33,40,000
+LTV cap: 75% = Rs 1,68,00,000
+Eligible loan: Rs 1,33,40,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+22,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 28
+ITR: 2 years filed. PAT previous year Rs 16,30,000, latest year Rs 12,40,000. Depreciation previous year Rs 3,60,000, latest year Rs 60,000
+GST turnover (last 12 months): Rs 3,19,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,12,00,000
+Loan requested: Rs 87,00,000 for 20 years at 8.25% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 19,90,000 to Rs 13,00,000, so only the latest year is used: Rs 13,00,000 a year = Rs 1,08,333 a month.
+Appraised monthly income: Rs 1,08,300
+FOIR: 60%
+EMI capacity: Rs 64,980 - existing EMIs Rs 0 = Rs 64,980
+Tenure: 20 years
+Income-based eligibility: Rs 76,20,000
+LTV cap: 75% = Rs 84,00,000
+Eligible loan: Rs 76,20,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+23,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 52
+Net monthly salary: Rs 1,06,000. Average monthly variable pay: Rs 5,000
+Rental income: Rs 33,000 per month, not documented
+Existing EMIs: Rs 14,000 per month
+Property value: Rs 1,04,00,000
+Loan requested: Rs 79,00,000 for 25 years at 9.5% p.a.","Method: SALARIED
+Working: net salary Rs 1,06,000 + 50% of variable pay Rs 5,000 = Rs 1,08,500 a month. Rent is not documented, so it is ignored.
+Appraised monthly income: Rs 1,08,500
+FOIR: 60%
+EMI capacity: Rs 65,100 - existing EMIs Rs 14,000 = Rs 51,100
+Tenure: 8 years (limited by age 60)
+Income-based eligibility: Rs 34,20,000
+LTV cap: 75% = Rs 78,00,000
+Eligible loan: Rs 34,20,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+24,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 30
+Net monthly salary: Rs 2,19,000. Average monthly variable pay: Rs 0
+Rental income: Rs 44,000 per month, documented
+Existing EMIs: Rs 17,000 per month
+Property value: Rs 2,43,00,000
+Loan requested: Rs 1,88,00,000 for 15 years at 8.75% p.a.","Method: SALARIED
+Working: net salary Rs 2,19,000 + 50% of variable pay Rs 0 = Rs 2,19,000 a month. Add 70% of documented rent Rs 44,000 = Rs 30,800.
+Appraised monthly income: Rs 2,49,800
+FOIR: 60%
+EMI capacity: Rs 1,49,880 - existing EMIs Rs 17,000 = Rs 1,32,880
+Tenure: 15 years
+Income-based eligibility: Rs 1,32,90,000
+LTV cap: 75% = Rs 1,82,25,000
+Eligible loan: Rs 1,32,90,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+25,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 40
+ITR: 0 year(s) filed
+GST turnover (last 12 months): Rs 3,63,00,000
+Rental income: none
+Existing EMIs: Rs 74,000 per month
+Property value: Rs 59,00,000
+Loan requested: Rs 35,00,000 for 15 years at 10.5% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 8% margin on turnover Rs 3,63,00,000 = Rs 29,04,000 a year = Rs 2,42,000 a month.
+Appraised monthly income: Rs 2,42,000
+FOIR: 60%
+EMI capacity: Rs 1,45,200 - existing EMIs Rs 74,000 = Rs 71,200
+Tenure: 15 years
+Income-based eligibility: Rs 64,40,000
+LTV cap: 80% = Rs 47,20,000
+Eligible loan: Rs 35,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+26,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 51
+ITR: 2 years filed. PAT previous year Rs 6,70,000, latest year Rs 5,60,000. Depreciation previous year Rs 2,00,000, latest year Rs 4,90,000
+GST turnover (last 12 months): Rs 2,83,00,000
+Rental income: Rs 58,000 per month, documented
+Existing EMIs: Rs 60,000 per month
+Property value: Rs 51,00,000
+Loan requested: Rs 32,00,000 for 20 years at 8.25% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 8,70,000 then Rs 10,50,000, not falling, so the average is used: Rs 9,60,000 a year = Rs 80,000 a month. Add 70% of documented rent Rs 58,000 = Rs 40,600.
+Appraised monthly income: Rs 1,20,600
+FOIR: 60%
+EMI capacity: Rs 72,360 - existing EMIs Rs 60,000 = Rs 12,360
+Tenure: 19 years (limited by age 70)
+Income-based eligibility: Rs 14,20,000
+LTV cap: 80% = Rs 40,80,000
+Eligible loan: Rs 14,20,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+27,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 41
+Net monthly salary: Rs 35,000. Average monthly variable pay: Rs 0
+Rental income: Rs 31,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 92,00,000
+Loan requested: Rs 74,00,000 for 20 years at 10.5% p.a.","Method: SALARIED
+Working: net salary Rs 35,000 + 50% of variable pay Rs 0 = Rs 35,000 a month. Add 70% of documented rent Rs 31,000 = Rs 21,700.
+Appraised monthly income: Rs 56,700
+FOIR: 55%
+EMI capacity: Rs 31,185 - existing EMIs Rs 0 = Rs 31,185
+Tenure: 19 years (limited by age 60)
+Income-based eligibility: Rs 30,70,000
+LTV cap: 75% = Rs 69,00,000
+Eligible loan: Rs 30,70,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+28,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 28
+Net monthly salary: Rs 43,000. Average monthly variable pay: Rs 0
+Rental income: Rs 13,000 per month, not documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,03,00,000
+Loan requested: Rs 1,87,00,000 for 15 years at 9.75% p.a.","Method: SALARIED
+Working: net salary Rs 43,000 + 50% of variable pay Rs 0 = Rs 43,000 a month. Rent is not documented, so it is ignored.
+Appraised monthly income: Rs 43,000
+FOIR: 50%
+EMI capacity: Rs 21,500 - existing EMIs Rs 0 = Rs 21,500
+Tenure: 15 years
+Income-based eligibility: Rs 20,20,000
+LTV cap: 75% = Rs 1,52,25,000
+Eligible loan: Rs 20,20,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+29,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 29
+ITR: 2 years filed. PAT previous year Rs 13,80,000, latest year Rs 11,30,000. Depreciation previous year Rs 3,90,000, latest year Rs 1,60,000
+GST turnover (last 12 months): not available
+Rental income: Rs 8,000 per month, documented
+Existing EMIs: Rs 15,000 per month
+Property value: Rs 2,09,00,000
+Loan requested: Rs 1,51,00,000 for 25 years at 10.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 17,70,000 to Rs 12,90,000, so only the latest year is used: Rs 12,90,000 a year = Rs 1,07,500 a month. Add 70% of documented rent Rs 8,000 = Rs 5,600.
+Appraised monthly income: Rs 1,13,100
+FOIR: 60%
+EMI capacity: Rs 67,860 - existing EMIs Rs 15,000 = Rs 52,860
+Tenure: 25 years
+Income-based eligibility: Rs 55,90,000
+LTV cap: 75% = Rs 1,56,75,000
+Eligible loan: Rs 55,90,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+30,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 41
+ITR: 1 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: Rs 23,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,56,00,000
+Loan requested: Rs 1,00,00,000 for 20 years at 8.5% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+31,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 40
+ITR: 2 years filed. PAT previous year Rs 25,70,000, latest year Rs 28,80,000. Depreciation previous year Rs 3,80,000, latest year Rs 4,70,000
+GST turnover (last 12 months): Rs 4,27,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,46,00,000
+Loan requested: Rs 1,70,00,000 for 30 years at 9.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 29,50,000 then Rs 33,50,000, not falling, so the average is used: Rs 31,50,000 a year = Rs 2,62,500 a month.
+Appraised monthly income: Rs 2,62,500
+FOIR: 60%
+EMI capacity: Rs 1,57,500 - existing EMIs Rs 0 = Rs 1,57,500
+Tenure: 30 years
+Income-based eligibility: Rs 1,87,30,000
+LTV cap: 75% = Rs 1,84,50,000
+Eligible loan: Rs 1,70,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+32,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 59
+ITR: 0 year(s) filed
+GST turnover (last 12 months): Rs 1,36,00,000
+Rental income: Rs 25,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 63,00,000
+Loan requested: Rs 51,00,000 for 30 years at 8.25% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 8% margin on turnover Rs 1,36,00,000 = Rs 10,88,000 a year = Rs 90,666 a month. Add 70% of documented rent Rs 25,000 = Rs 17,500.
+Appraised monthly income: Rs 1,08,100
+FOIR: 60%
+EMI capacity: Rs 64,860 - existing EMIs Rs 0 = Rs 64,860
+Tenure: 11 years (limited by age 70)
+Income-based eligibility: Rs 56,10,000
+LTV cap: 80% = Rs 50,40,000
+Eligible loan: Rs 50,40,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+33,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 33
+Net monthly salary: Rs 2,39,000. Average monthly variable pay: Rs 0
+Rental income: none
+Existing EMIs: Rs 7,000 per month
+Property value: Rs 82,00,000
+Loan requested: Rs 70,00,000 for 15 years at 9.0% p.a.","Method: SALARIED
+Working: net salary Rs 2,39,000 + 50% of variable pay Rs 0 = Rs 2,39,000 a month.
+Appraised monthly income: Rs 2,39,000
+FOIR: 60%
+EMI capacity: Rs 1,43,400 - existing EMIs Rs 7,000 = Rs 1,36,400
+Tenure: 15 years
+Income-based eligibility: Rs 1,34,40,000
+LTV cap: 75% = Rs 61,50,000
+Eligible loan: Rs 61,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+34,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 31
+ITR: 0 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,66,00,000
+Loan requested: Rs 1,57,00,000 for 10 years at 9.75% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+35,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, chartered accountant, age 36
+ITR: 2 years filed. PAT previous year Rs 6,90,000, latest year Rs 5,90,000. Depreciation previous year Rs 3,30,000, latest year Rs 1,90,000
+Gross professional receipts (latest year): Rs 36,50,000
+GST turnover (last 12 months): Rs 4,02,00,000
+Rental income: Rs 25,000 per month, not documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 55,00,000
+Loan requested: Rs 33,00,000 for 15 years at 9.75% p.a.","Method: GROSS_RECEIPTS
+Working: professional with ITR filed, so 50% of gross receipts Rs 36,50,000 = Rs 18,25,000 a year = Rs 1,52,083 a month. Rent is not documented, so it is ignored.
+Appraised monthly income: Rs 1,52,000
+FOIR: 60%
+EMI capacity: Rs 91,200 - existing EMIs Rs 0 = Rs 91,200
+Tenure: 15 years
+Income-based eligibility: Rs 86,00,000
+LTV cap: 80% = Rs 44,00,000
+Eligible loan: Rs 33,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+36,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 55
+ITR: 0 year(s) filed
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,49,00,000
+Loan requested: Rs 1,17,00,000 for 20 years at 10.0% p.a.","Method: NOT_ASSESSABLE
+Working: fewer than 2 years of ITR and no GST returns, so no income method applies.
+Decision: NOT_ASSESSABLE
+Next step: ask for 2 years of ITR with computation, or 12 months of GST returns."
+37,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 46
+Net monthly salary: Rs 2,91,000. Average monthly variable pay: Rs 13,000
+Rental income: Rs 30,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,42,00,000
+Loan requested: Rs 2,06,00,000 for 20 years at 8.25% p.a.","Method: SALARIED
+Working: net salary Rs 2,91,000 + 50% of variable pay Rs 13,000 = Rs 2,97,500 a month. Add 70% of documented rent Rs 30,000 = Rs 21,000.
+Appraised monthly income: Rs 3,18,500
+FOIR: 60%
+EMI capacity: Rs 1,91,100 - existing EMIs Rs 0 = Rs 1,91,100
+Tenure: 14 years (limited by age 60)
+Income-based eligibility: Rs 1,90,00,000
+LTV cap: 75% = Rs 1,81,50,000
+Eligible loan: Rs 1,81,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+38,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 50
+ITR: 1 year(s) filed
+GST turnover (last 12 months): Rs 75,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 65,00,000
+Loan requested: Rs 55,00,000 for 15 years at 9.25% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 15% margin on turnover Rs 75,00,000 = Rs 11,25,000 a year = Rs 93,750 a month.
+Appraised monthly income: Rs 93,700
+FOIR: 55%
+EMI capacity: Rs 51,535 - existing EMIs Rs 0 = Rs 51,535
+Tenure: 15 years
+Income-based eligibility: Rs 50,00,000
+LTV cap: 80% = Rs 52,00,000
+Eligible loan: Rs 50,00,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+39,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 41
+Net monthly salary: Rs 1,88,000. Average monthly variable pay: Rs 16,000
+Rental income: none
+Existing EMIs: Rs 46,000 per month
+Property value: Rs 32,00,000
+Loan requested: Rs 29,00,000 for 20 years at 9.0% p.a.","Method: SALARIED
+Working: net salary Rs 1,88,000 + 50% of variable pay Rs 16,000 = Rs 1,96,000 a month.
+Appraised monthly income: Rs 1,96,000
+FOIR: 60%
+EMI capacity: Rs 1,17,600 - existing EMIs Rs 46,000 = Rs 71,600
+Tenure: 19 years (limited by age 60)
+Income-based eligibility: Rs 78,00,000
+LTV cap: 80% = Rs 25,60,000
+Eligible loan: Rs 25,60,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+40,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 57
+ITR: 2 years filed. PAT previous year Rs 15,80,000, latest year Rs 17,00,000. Depreciation previous year Rs 3,90,000, latest year Rs 2,20,000
+GST turnover (last 12 months): Rs 96,00,000
+Rental income: Rs 28,000 per month, documented
+Existing EMIs: Rs 34,000 per month
+Property value: Rs 1,26,00,000
+Loan requested: Rs 1,08,00,000 for 30 years at 10.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 19,70,000 to Rs 19,20,000, so only the latest year is used: Rs 19,20,000 a year = Rs 1,60,000 a month. Add 70% of documented rent Rs 28,000 = Rs 19,600.
+Appraised monthly income: Rs 1,79,600
+FOIR: 60%
+EMI capacity: Rs 1,07,760 - existing EMIs Rs 34,000 = Rs 73,760
+Tenure: 13 years (limited by age 70)
+Income-based eligibility: Rs 62,60,000
+LTV cap: 75% = Rs 94,50,000
+Eligible loan: Rs 62,60,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+41,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 55
+ITR: 1 year(s) filed
+GST turnover (last 12 months): Rs 4,02,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 28,00,000
+Loan requested: Rs 21,00,000 for 15 years at 9.5% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 8% margin on turnover Rs 4,02,00,000 = Rs 32,16,000 a year = Rs 2,68,000 a month.
+Appraised monthly income: Rs 2,68,000
+FOIR: 60%
+EMI capacity: Rs 1,60,800 - existing EMIs Rs 0 = Rs 1,60,800
+Tenure: 15 years
+Income-based eligibility: Rs 1,53,90,000
+LTV cap: 90% = Rs 25,20,000
+Eligible loan: Rs 21,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+42,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 27
+Net monthly salary: Rs 64,000. Average monthly variable pay: Rs 0
+Rental income: none
+Existing EMIs: Rs 27,000 per month
+Property value: Rs 1,88,00,000
+Loan requested: Rs 1,52,00,000 for 30 years at 8.5% p.a.","Method: SALARIED
+Working: net salary Rs 64,000 + 50% of variable pay Rs 0 = Rs 64,000 a month.
+Appraised monthly income: Rs 64,000
+FOIR: 55%
+EMI capacity: Rs 35,200 - existing EMIs Rs 27,000 = Rs 8,200
+Tenure: 30 years
+Income-based eligibility: Rs 10,60,000
+LTV cap: 75% = Rs 1,41,00,000
+Eligible loan: Rs 10,60,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+43,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, chartered accountant, age 46
+ITR: 1 year(s) filed
+Gross professional receipts (latest year): Rs 52,00,000
+GST turnover (last 12 months): Rs 3,51,00,000
+Rental income: Rs 33,000 per month, documented
+Existing EMIs: Rs 53,000 per month
+Property value: Rs 2,10,00,000
+Loan requested: Rs 1,60,00,000 for 20 years at 9.75% p.a.","Method: GROSS_RECEIPTS
+Working: professional with ITR filed, so 50% of gross receipts Rs 52,00,000 = Rs 26,00,000 a year = Rs 2,16,666 a month. Add 70% of documented rent Rs 33,000 = Rs 23,100.
+Appraised monthly income: Rs 2,39,700
+FOIR: 60%
+EMI capacity: Rs 1,43,820 - existing EMIs Rs 53,000 = Rs 90,820
+Tenure: 20 years
+Income-based eligibility: Rs 95,70,000
+LTV cap: 75% = Rs 1,57,50,000
+Eligible loan: Rs 95,70,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+44,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 38
+Net monthly salary: Rs 2,10,000. Average monthly variable pay: Rs 0
+Rental income: Rs 14,000 per month, not documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,80,00,000
+Loan requested: Rs 1,38,00,000 for 30 years at 8.5% p.a.","Method: SALARIED
+Working: net salary Rs 2,10,000 + 50% of variable pay Rs 0 = Rs 2,10,000 a month. Rent is not documented, so it is ignored.
+Appraised monthly income: Rs 2,10,000
+FOIR: 60%
+EMI capacity: Rs 1,26,000 - existing EMIs Rs 0 = Rs 1,26,000
+Tenure: 22 years (limited by age 60)
+Income-based eligibility: Rs 1,50,20,000
+LTV cap: 75% = Rs 1,35,00,000
+Eligible loan: Rs 1,35,00,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+45,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 43
+ITR: 2 years filed. PAT previous year Rs 9,60,000, latest year Rs 7,00,000. Depreciation previous year Rs 80,000, latest year Rs 1,80,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 75,000 per month
+Property value: Rs 2,80,00,000
+Loan requested: Rs 2,07,00,000 for 15 years at 8.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 10,40,000 to Rs 8,80,000, so only the latest year is used: Rs 8,80,000 a year = Rs 73,333 a month.
+Appraised monthly income: Rs 73,300
+FOIR: 55%
+EMI capacity: Rs 40,315 - existing EMIs Rs 75,000 = -Rs 34,685
+Decision: NOT_ELIGIBLE
+Reason: existing EMIs use up the full FOIR limit."
+46,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 60
+ITR: 2 years filed. PAT previous year Rs 25,20,000, latest year Rs 33,80,000. Depreciation previous year Rs 50,000, latest year Rs 2,20,000
+GST turnover (last 12 months): Rs 2,81,00,000
+Rental income: Rs 49,000 per month, documented
+Existing EMIs: Rs 35,000 per month
+Property value: Rs 2,79,00,000
+Loan requested: Rs 2,63,00,000 for 25 years at 8.75% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 25,70,000 then Rs 36,00,000, not falling, so the average is used: Rs 30,85,000 a year = Rs 2,57,083 a month. Add 70% of documented rent Rs 49,000 = Rs 34,300.
+Appraised monthly income: Rs 2,91,300
+FOIR: 60%
+EMI capacity: Rs 1,74,780 - existing EMIs Rs 35,000 = Rs 1,39,780
+Tenure: 10 years (limited by age 70)
+Income-based eligibility: Rs 1,11,50,000
+LTV cap: 75% = Rs 2,09,25,000
+Eligible loan: Rs 1,11,50,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+47,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 29
+ITR: 1 year(s) filed
+GST turnover (last 12 months): Rs 3,59,00,000
+Rental income: none
+Existing EMIs: Rs 10,000 per month
+Property value: Rs 53,00,000
+Loan requested: Rs 26,00,000 for 10 years at 9.0% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 10% margin on turnover Rs 3,59,00,000 = Rs 35,90,000 a year = Rs 2,99,166 a month.
+Appraised monthly income: Rs 2,99,100
+FOIR: 60%
+EMI capacity: Rs 1,79,460 - existing EMIs Rs 10,000 = Rs 1,69,460
+Tenure: 10 years
+Income-based eligibility: Rs 1,33,70,000
+LTV cap: 80% = Rs 42,40,000
+Eligible loan: Rs 26,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+48,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 58
+ITR: 2 years filed. PAT previous year Rs 39,70,000, latest year Rs 23,90,000. Depreciation previous year Rs 4,60,000, latest year Rs 20,000
+GST turnover (last 12 months): Rs 1,09,00,000
+Rental income: none
+Existing EMIs: Rs 75,000 per month
+Property value: Rs 2,54,00,000
+Loan requested: Rs 1,59,00,000 for 10 years at 8.25% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) fell from Rs 44,30,000 to Rs 24,10,000, so only the latest year is used: Rs 24,10,000 a year = Rs 2,00,833 a month.
+Appraised monthly income: Rs 2,00,800
+FOIR: 60%
+EMI capacity: Rs 1,20,480 - existing EMIs Rs 75,000 = Rs 45,480
+Tenure: 10 years
+Income-based eligibility: Rs 37,00,000
+LTV cap: 75% = Rs 1,90,50,000
+Eligible loan: Rs 37,00,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+49,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, architect, age 27
+ITR: 1 year(s) filed
+Gross professional receipts (latest year): Rs 1,12,50,000
+GST turnover (last 12 months): not available
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,98,00,000
+Loan requested: Rs 1,61,00,000 for 10 years at 8.75% p.a.","Method: GROSS_RECEIPTS
+Working: professional with ITR filed, so 50% of gross receipts Rs 1,12,50,000 = Rs 56,25,000 a year = Rs 4,68,750 a month.
+Appraised monthly income: Rs 4,68,700
+FOIR: 60%
+EMI capacity: Rs 2,81,220 - existing EMIs Rs 0 = Rs 2,81,220
+Tenure: 10 years
+Income-based eligibility: Rs 2,24,30,000
+LTV cap: 75% = Rs 1,48,50,000
+Eligible loan: Rs 1,48,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+50,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, manufacturer, age 61
+ITR: 2 years filed. PAT previous year Rs 13,20,000, latest year Rs 16,70,000. Depreciation previous year Rs 4,30,000, latest year Rs 1,60,000
+GST turnover (last 12 months): Rs 1,60,00,000
+Rental income: none
+Existing EMIs: Rs 38,000 per month
+Property value: Rs 1,75,00,000
+Loan requested: Rs 1,25,00,000 for 15 years at 10.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 17,50,000 then Rs 18,30,000, not falling, so the average is used: Rs 17,90,000 a year = Rs 1,49,166 a month.
+Appraised monthly income: Rs 1,49,100
+FOIR: 60%
+EMI capacity: Rs 89,460 - existing EMIs Rs 38,000 = Rs 51,460
+Tenure: 9 years (limited by age 70)
+Income-based eligibility: Rs 35,80,000
+LTV cap: 75% = Rs 1,31,25,000
+Eligible loan: Rs 35,80,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+51,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 26
+ITR: 2 years filed. PAT previous year Rs 11,80,000, latest year Rs 17,70,000. Depreciation previous year Rs 4,50,000, latest year Rs 10,000
+GST turnover (last 12 months): Rs 4,71,00,000
+Rental income: Rs 24,000 per month, documented
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,02,00,000
+Loan requested: Rs 91,00,000 for 15 years at 9.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 16,30,000 then Rs 17,80,000, not falling, so the average is used: Rs 17,05,000 a year = Rs 1,42,083 a month. Add 70% of documented rent Rs 24,000 = Rs 16,800.
+Appraised monthly income: Rs 1,58,800
+FOIR: 60%
+EMI capacity: Rs 95,280 - existing EMIs Rs 0 = Rs 95,280
+Tenure: 15 years
+Income-based eligibility: Rs 91,20,000
+LTV cap: 75% = Rs 76,50,000
+Eligible loan: Rs 76,50,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+52,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 60
+Net monthly salary: Rs 2,67,000. Average monthly variable pay: Rs 0
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,10,00,000
+Loan requested: Rs 71,00,000 for 30 years at 8.75% p.a.","Method: SALARIED
+Working: net salary Rs 2,67,000 + 50% of variable pay Rs 0 = Rs 2,67,000 a month.
+Appraised monthly income: Rs 2,67,000
+FOIR: 60%
+EMI capacity: Rs 1,60,200 - existing EMIs Rs 0 = Rs 1,60,200
+Tenure: 0 years available to age 60
+Decision: NOT_ELIGIBLE
+Reason: less than 5 years of tenure left before the age limit."
+53,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 50
+Net monthly salary: Rs 1,08,000. Average monthly variable pay: Rs 0
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,89,00,000
+Loan requested: Rs 1,60,00,000 for 20 years at 10.5% p.a.","Method: SALARIED
+Working: net salary Rs 1,08,000 + 50% of variable pay Rs 0 = Rs 1,08,000 a month.
+Appraised monthly income: Rs 1,08,000
+FOIR: 60%
+EMI capacity: Rs 64,800 - existing EMIs Rs 0 = Rs 64,800
+Tenure: 10 years (limited by age 60)
+Income-based eligibility: Rs 48,00,000
+LTV cap: 75% = Rs 1,41,75,000
+Eligible loan: Rs 48,00,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+54,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, architect, age 38
+ITR: 0 year(s) filed
+Gross professional receipts (latest year): Rs 34,50,000
+GST turnover (last 12 months): Rs 3,51,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 1,45,00,000
+Loan requested: Rs 1,18,00,000 for 20 years at 9.0% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 15% margin on turnover Rs 3,51,00,000 = Rs 52,65,000 a year = Rs 4,38,750 a month.
+Appraised monthly income: Rs 4,38,700
+FOIR: 60%
+EMI capacity: Rs 2,63,220 - existing EMIs Rs 0 = Rs 2,63,220
+Tenure: 20 years
+Income-based eligibility: Rs 2,92,50,000
+LTV cap: 75% = Rs 1,08,75,000
+Eligible loan: Rs 1,08,70,000
+Binding constraint: LTV
+Decision: ELIGIBLE"
+55,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 28
+Net monthly salary: Rs 58,000. Average monthly variable pay: Rs 10,000
+Rental income: none
+Existing EMIs: Rs 61,000 per month
+Property value: Rs 1,93,00,000
+Loan requested: Rs 1,40,00,000 for 30 years at 8.75% p.a.","Method: SALARIED
+Working: net salary Rs 58,000 + 50% of variable pay Rs 10,000 = Rs 63,000 a month.
+Appraised monthly income: Rs 63,000
+FOIR: 55%
+EMI capacity: Rs 34,650 - existing EMIs Rs 61,000 = -Rs 26,350
+Decision: NOT_ELIGIBLE
+Reason: existing EMIs use up the full FOIR limit."
+56,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, services business, age 52
+ITR: 0 year(s) filed
+GST turnover (last 12 months): Rs 1,71,00,000
+Rental income: none
+Existing EMIs: Rs 66,000 per month
+Property value: Rs 2,11,00,000
+Loan requested: Rs 1,71,00,000 for 25 years at 8.75% p.a.","Method: GST_SURROGATE
+Working: fewer than 2 ITRs, GST returns available, so 15% margin on turnover Rs 1,71,00,000 = Rs 25,65,000 a year = Rs 2,13,750 a month.
+Appraised monthly income: Rs 2,13,700
+FOIR: 60%
+EMI capacity: Rs 1,28,220 - existing EMIs Rs 66,000 = Rs 62,220
+Tenure: 18 years (limited by age 70)
+Income-based eligibility: Rs 67,50,000
+LTV cap: 75% = Rs 1,58,25,000
+Eligible loan: Rs 67,50,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+57,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Self-employed, trader, age 54
+ITR: 2 years filed. PAT previous year Rs 29,50,000, latest year Rs 32,00,000. Depreciation previous year Rs 3,80,000, latest year Rs 1,90,000
+GST turnover (last 12 months): Rs 3,44,00,000
+Rental income: none
+Existing EMIs: Rs 0 per month
+Property value: Rs 2,52,00,000
+Loan requested: Rs 1,47,00,000 for 25 years at 9.5% p.a.","Method: NET_PROFIT
+Working: cash profit (PAT + depreciation) was Rs 33,30,000 then Rs 33,90,000, not falling, so the average is used: Rs 33,60,000 a year = Rs 2,80,000 a month.
+Appraised monthly income: Rs 2,80,000
+FOIR: 60%
+EMI capacity: Rs 1,68,000 - existing EMIs Rs 0 = Rs 1,68,000
+Tenure: 16 years (limited by age 70)
+Income-based eligibility: Rs 1,65,50,000
+LTV cap: 75% = Rs 1,89,00,000
+Eligible loan: Rs 1,47,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
+58,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 52
+Net monthly salary: Rs 1,90,000. Average monthly variable pay: Rs 8,000
+Rental income: Rs 58,000 per month, documented
+Existing EMIs: Rs 59,000 per month
+Property value: Rs 2,96,00,000
+Loan requested: Rs 2,71,00,000 for 10 years at 8.25% p.a.","Method: SALARIED
+Working: net salary Rs 1,90,000 + 50% of variable pay Rs 8,000 = Rs 1,94,000 a month. Add 70% of documented rent Rs 58,000 = Rs 40,600.
+Appraised monthly income: Rs 2,34,600
+FOIR: 60%
+EMI capacity: Rs 1,40,760 - existing EMIs Rs 59,000 = Rs 81,760
+Tenure: 8 years (limited by age 60)
+Income-based eligibility: Rs 57,30,000
+LTV cap: 75% = Rs 2,22,00,000
+Eligible loan: Rs 57,30,000
+Binding constraint: INCOME
+Decision: ELIGIBLE"
+59,"Assess home-loan eligibility under Open Rulebook v1.
+Applicant: Salaried, salaried employee, age 37
+Net monthly salary: Rs 98,000. Average monthly variable pay: Rs 0
+Rental income: Rs 53,000 per month, not documented
+Existing EMIs: Rs 30,000 per month
+Property value: Rs 39,00,000
+Loan requested: Rs 22,00,000 for 15 years at 9.0% p.a.","Method: SALARIED
+Working: net salary Rs 98,000 + 50% of variable pay Rs 0 = Rs 98,000 a month. Rent is not documented, so it is ignored.
+Appraised monthly income: Rs 98,000
+FOIR: 55%
+EMI capacity: Rs 53,900 - existing EMIs Rs 30,000 = Rs 23,900
+Tenure: 15 years
+Income-based eligibility: Rs 23,50,000
+LTV cap: 80% = Rs 31,20,000
+Eligible loan: Rs 22,00,000
+Binding constraint: REQUESTED
+Decision: ELIGIBLE"
