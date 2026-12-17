@@ -19,6 +19,14 @@ Built for the Adaptive Intelligence Challenge using Adaption (Adaptive Data, Aut
 
 Base model: Qwen/Qwen3.5-2B. Training: LoRA (r=32, alpha=64), 3 epochs, learning rate 5e-5, run with Adaption AutoScientist (Tiny) on 500 rulebook rows plus 500 general-purpose rows added by Adaption for diversity. Training recipe: chosen by AutoScientist (TBD).
 
+## How Adaption was used
+
+- **Adaptive Data:** uploaded the 500 cases, mapped prompt and completion, and ran the quality evaluation (initial grade 3/10; the grader is tuned for conversational text and these rows are terse and numeric). Adapted the data with Prompt Deduplication and Checklist verification; Adaption reported a 180% quality gain.
+- **Blueprint:** one rule set telling the adaptation to follow Open Rulebook v1, keep every figure unchanged and keep the fixed output line order.
+- **Visualize:** asked for row counts by Method and Decision. It returned 408 ELIGIBLE, 51 NOT_ELIGIBLE and 41 NOT_ASSESSABLE, which matches the generator.
+- **Inspection before training:** compared original and enhanced completions side by side. The enhanced ones had changed margins, FOIR values and the output format, so training used the original completions.
+- **AutoScientist (Tiny):** instruction tuning on Qwen3.5-2B with LoRA, with 500 general-purpose rows added by Adaption to meet the 1,000-row minimum.
+
 ## Open Rulebook v1
 
 An illustrative, generic policy written for this project. It is not any lender's credit policy.
